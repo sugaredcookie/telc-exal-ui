@@ -1,0 +1,202 @@
+/* ================= PAGE ================= */
+@page {
+  size: A4;
+  margin: 150mm;
+}
+
+/* body {
+  font-family: "Times New Roman", serif;
+  font-size: 11px;
+  color: #000;
+} */
+
+.page-title {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+/* ================= CONTAINER ================= */
+.receipt-container {
+   width: 210mm;
+  min-height: 297mm;
+  background: #fff;
+  margin: auto;
+  padding: 12mm;
+  border: 1px solid #000;
+  font-family: "Times New Roman", serif;
+  color: #000;
+  box-sizing: border-box;
+  margin-top: 30px;
+}
+
+/* ================= HEADER ================= */
+.receipt-header {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  align-items: center;
+  /* border-bottom: 1px solid #000; */
+  padding-bottom: 4px;
+  border: 1px solid #000;
+}
+
+.logo {
+  width: 70px;
+  height: auto;
+  margin: 5px;
+}
+
+.header-text {
+  text-align: center;
+}
+
+.header-text h3 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.header-text p {
+  margin: 2px 0 0;
+  font-size: 10px;
+  line-height: 1.2;
+}
+
+/* ================= TOP DETAILS ================= */
+.top-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 1px solid #000;
+}
+
+.top-row .left,
+.top-row .right {
+  padding: 4px;
+  font-size: 11px;
+}
+
+.top-row .right {
+  border-left: 1px solid #000;
+  border-right: 1px solid #000;
+}
+.top-row .left{
+    border-left: 1px solid #000;
+}
+
+.rd-title {
+  text-align: right;
+  font-weight: bold;
+  margin-bottom: 2px;
+  border-bottom: 1px solid #000;
+}
+
+.state {
+  padding: 4px;
+  border-bottom: 1px solid #000;
+  border-right: 1px solid;
+  border-left: 1px solid;
+}
+
+/* ================= TABLE ================= */
+.receipt-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 11px;
+}
+
+.receipt-table th,
+.receipt-table td {
+  border: 1px solid #000;
+  padding: 3px;
+}
+
+.receipt-table th {
+  text-align: center;
+  font-weight: bold;
+}
+
+/* COLUMN WIDTHS (VERY IMPORTANT) */
+.receipt-table th:nth-child(1),
+.receipt-table td:nth-child(1) { width: 5%; text-align: center; }
+
+.receipt-table th:nth-child(2),
+.receipt-table td:nth-child(2) { width: 33%; text-align: left; }
+
+.receipt-table th:nth-child(3),
+.receipt-table td:nth-child(3) { width: 10%; text-align: center; }
+
+.receipt-table th:nth-child(4),
+.receipt-table td:nth-child(4) { width: 8%; text-align: center; }
+
+.receipt-table th:nth-child(5),
+.receipt-table td:nth-child(5),
+.receipt-table th:nth-child(6),
+.receipt-table td:nth-child(6),
+.receipt-table th:nth-child(7),
+.receipt-table td:nth-child(7) {
+  width: 11%;
+  text-align: right;
+}
+
+/* Empty rows (big height like image) */
+.empty-row td {
+  height: 55px;
+}
+
+/* ================= TOTAL ROW ================= */
+.receipt-table tfoot tr:first-child td {
+  font-weight: bold;
+}
+
+/* ================= WORDS + SUMMARY ================= */
+.words {
+  text-align: left;
+  padding: 6px;
+  line-height: 1.4;
+}
+
+.summary {
+  padding: 0;
+}
+
+.summary p {
+  margin: 0;
+  padding: 4px 6px;
+  border-bottom: 1px solid #000;
+}
+
+.summary p:last-child {
+  border-bottom: none;
+}
+
+/* ================= FOOTER ================= */
+.auth {
+  text-align: center;
+  margin-top: 12px;
+  font-size: 11px;
+}
+
+.sign {
+  text-align: center;
+  margin-top: 22px;
+  font-size: 11px;
+}
+
+.note {
+  text-align: center;
+  font-size: 10px;
+  margin-top: 6px;
+}
+.signature-section{
+    /* border-left: 1px solid #000;
+    border-bottom: 1px solid #000;
+    border-right: 1px solid #000; */
+    border: 1px solid #000;
+}
+.rd-title-below{
+ justify-items: end;
+}
+.empty-tr{
+  height: 25px;
+}

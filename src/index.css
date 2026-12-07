@@ -1,0 +1,62 @@
+/* Auto upward scroll animation */
+@keyframes autoScrollUp {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-50%); /* adjust based on content size */
+  }
+}
+body{
+  margin: 0;
+ font-family: "Fira Sans", sans-serif !important;
+}
+
+.notice-scroll-wrapper {
+  overflow: hidden;
+  position: relative;
+}
+
+.notice-scroll-content {
+  animation: autoScrollUp 18s linear infinite;
+}
+
+@keyframes slideDown {
+  0% { opacity: 0; transform: translateY(-10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.animate-slideDown {
+  animation: slideDown 0.25s ease-out;
+}
+/* Auto-scroll animation */
+.notice-scroll-wrapper {
+  overflow: hidden;
+  position: relative;
+}
+
+.notice-scroll-content {
+  animation: noticeScroll 20s linear infinite;
+}
+
+/* pause on hover */
+.notice-scroll-wrapper:hover .notice-scroll-content {
+  animation-play-state: paused;
+}
+
+@keyframes noticeScroll {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+h1{
+  color: #212121;
+}
+h2{
+  color: #a81411;
+}
+
+

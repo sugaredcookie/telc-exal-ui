@@ -1,0 +1,3 @@
+- [ ] Remove setSelectedFile(null) in uploadResult to keep PDF name after upload
+- [ ] Format examDate in schedule dropdown to remove time
+- [ ] Add bg-white class to student name h4
